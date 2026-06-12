@@ -1,0 +1,14 @@
+{
+  "chainId": 50,
+  "address": "0xb5e1595a8464299bC7fCfC2750A963972ce0d01f",
+  "name": "AgriChain NFT",
+  "symbol": "AGC",
+  "decimals": 0,
+  "type": "XRC721",
+  "logoURI": "https://agrichain.ripitlabs.com/logo.png",
+  "website": "https://agrichain.ripitlabs.com",
+  "description": "AgriChain NFT — ERC-721 tokens representing verified agricultural lot records on XDC Network. Issued by Rip It Labs.",
+  "social": {
+    "website": "https://ripitlabs.com"
+  }
+}

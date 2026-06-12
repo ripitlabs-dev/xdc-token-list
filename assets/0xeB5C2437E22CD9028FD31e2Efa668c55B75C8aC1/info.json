@@ -1,0 +1,14 @@
+{
+  "chainId": 50,
+  "address": "0xeB5C2437E22CD9028FD31e2Efa668c55B75C8aC1",
+  "name": "TradeFinanceChain NFT",
+  "symbol": "TFC",
+  "decimals": 0,
+  "type": "XRC721",
+  "logoURI": "https://tradefinancechain.ripitlabs.com/logo.png",
+  "website": "https://tradefinancechain.ripitlabs.com",
+  "description": "TradeFinanceChain NFT — ERC-721 tokens representing verified trade finance instruments on XDC Network. Issued by Rip It Labs.",
+  "social": {
+    "website": "https://ripitlabs.com"
+  }
+}
